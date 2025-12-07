@@ -1,0 +1,5 @@
+FROM httpd
+MAINTAINER NIKHIL
+LABEL THIS IS APP IMAGE
+EXPOSE 80
+COPY . /usr/local/apache2/htdocs/
